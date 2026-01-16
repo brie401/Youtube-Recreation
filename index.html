@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Layout Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Bar (sticky) -->
+  <header class="topbar">
+    <div class="topbar__left">
+      <div class="logo">YouTube</div>
+    </div>
+
+    <div class="topbar__center">
+      <div class="search">
+        <input class="search__input" type="text" placeholder="Search" />
+        <div class="search__icon">🔍</div>
+      </div>
+    </div>
+
+    <div class="topbar__right">
+      <div class="icon">🔔</div>
+      <div class="icon">⏺</div>
+      <div class="avatar" aria-label="Profile"></div>
+    </div>
+  </header>
+
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <a class="sideItem isActive" href="#">
+        <span class="sideItem__icon">🏠</span><span class="sideItem__label">Home</span>
+      </a>
+      <a class="sideItem" href="#">
+        <span class="sideItem__icon">▶</span><span class="sideItem__label">Shorts</span>
+      </a>
+      <a class="sideItem" href="#">
+        <span class="sideItem__icon">📺</span><span class="sideItem__label">Subscriptions</span>
+      </a>
+      <a class="sideItem" href="#">
+        <span class="sideItem__icon">📁</span><span class="sideItem__label">Library</span>
+      </a>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Chips (sticky under topbar) -->
+      <div class="chips">
+        <button class="chip isActive">All</button>
+        <button class="chip">Music</button>
+        <button class="chip">Gaming</button>
+        <button class="chip">Live</button>
+        <button class="chip">News</button>
+        <button class="chip">Podcasts</button>
+        <button class="chip">Computer Science</button>
+        <button class="chip">Flutter</button>
+      </div>
+
+      <!-- Video grid -->
+      <section class="grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="thumb">
+            <div class="duration">12:34</div>
+          </div>
+
+          <div class="meta">
+            <div class="channel"></div>
+            <div class="txt">
+              <div class="title">Video Title That Looks Like YouTube</div>
+              <div class="sub">Channel Name</div>
+              <div class="sub">1M views · 2 days ago</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Duplicate cards -->
+        <article class="card">
+          <div class="thumb"><div class="duration">9:10</div></div>
+          <div class="meta">
+            <div class="channel"></div>
+            <div class="txt">
+              <div class="title">Another Video Title Example</div>
+              <div class="sub">Channel Name</div>
+              <div class="sub">240K views · 1 week ago</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><div class="duration">18:02</div></div>
+          <div class="meta">
+            <div class="channel"></div>
+            <div class="txt">
+              <div class="title">Learning CSS Grid and Flexbox</div>
+              <div class="sub">Channel Name</div>
+              <div class="sub">56K views · 5 days ago</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><div class="duration">6:45</div></div>
+          <div class="meta">
+            <div class="channel"></div>
+            <div class="txt">
+              <div class="title">Responsive Layout Practice Project</div>
+              <div class="sub">Channel Name</div>
+              <div class="sub">800K views · 3 weeks ago</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><div class="duration">22:19</div></div>
+          <div class="meta">
+            <div class="channel"></div>
+            <div class="txt">
+              <div class="title">UI Layout Clone Walkthrough</div>
+              <div class="sub">Channel Name</div>
+              <div class="sub">93K views · 4 days ago</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><div class="duration">10:01</div></div>
+          <div class="meta">
+            <div class="channel"></div>
+            <div class="txt">
+              <div class="title">Designing Clean Cards and Spacing</div>
+              <div class="sub">Channel Name</div>
+              <div class="sub">2.1M views · 1 month ago</div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
